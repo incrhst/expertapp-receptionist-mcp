@@ -1,0 +1,37 @@
+{
+  "name": "expertapp-receptionist-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that lets an AI agent act as the receptionist for a business on expert.com.jm, without the API key ever entering the model's own context.",
+  "type": "module",
+  "bin": {
+    "expertapp-receptionist-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/incrhst/expertapp-receptionist-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "expert.com.jm",
+    "ai-receptionist",
+    "booking"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
